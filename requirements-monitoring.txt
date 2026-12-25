@@ -2,7 +2,7 @@
 # Install with: pip install -r requirements-monitoring.txt
 
 # Sentry SDK with FastAPI integration
-sentry-sdk[fastapi]==1.40.0
+sentry-sdk[fastapi]==1.45.1
 
 # Prometheus metrics (optional - for self-hosted monitoring)
 # prometheus-fastapi-instrumentator==6.1.0
